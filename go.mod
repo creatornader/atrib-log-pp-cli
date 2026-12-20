@@ -8,10 +8,10 @@ require (
 	github.com/spf13/cobra v1.10.2
 )
 
-require modernc.org/sqlite v1.61.1
+require modernc.org/sqlite v1.64.0
 
 require (
-	github.com/mark3labs/mcp-go v1.5.0
+	github.com/mark3labs/mcp-go v1.7.0
 	github.com/spf13/pflag v1.1.0
 )
 
@@ -28,7 +28,7 @@ require (
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
-	modernc.org/libc v1.79.0 // indirect
+	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
 )
